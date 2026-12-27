@@ -9,7 +9,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
 
     <application
-        android:label="tunnl"
+        android:label="Conduit"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="false">
@@ -185,7 +185,7 @@
             android:name=".TunnlTile"
             android:exported="true"
             android:icon="@mipmap/ic_launcher"
-            android:label="tunnl"
+            android:label="Conduit"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE"/>

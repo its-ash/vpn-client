@@ -19,7 +19,7 @@ class TunnlApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'tunnl',
+      title: 'Conduit',
       home: HomeScreen(vpn: vpn),
     );
   }

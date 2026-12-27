@@ -1,4 +1,4 @@
-STORE_ID := tunnl
+STORE_ID := conduit
 
 .PHONY: run build test deps clean distclean
 
@@ -24,4 +24,10 @@ distclean: clean
 	rm -rf native/third_party
 
 # deploy, release, bump, store-check, store-meta, version
+EXTRA_ASSETS := dist/tunnl.apk
+RELEASE_DEPS := legacy-asset
+
+legacy-asset:
+	@mkdir -p dist && cp "$(APK)" dist/tunnl.apk
+
 include store.mk

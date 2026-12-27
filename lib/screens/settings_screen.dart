@@ -109,8 +109,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ],
               ),
               const UiAppearanceSection(),
-              const UiUpdateSection(storeId: 'tunnl'),
-              const UiDeveloperSection(),
+              const UiUpdateSection(storeId: 'conduit'),
             ],
           ),
         );
