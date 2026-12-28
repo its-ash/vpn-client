@@ -166,7 +166,7 @@ class _HomeScreenState extends State<HomeScreen> {
       listenable: vpn,
       builder: (context, _) => UiScaffold(
         appBar: UiAppBar(
-          title: 'Conduit',
+          title: 'VPN Client',
           actions: [
             UiIconButton(
               Icons.receipt_long_rounded,

@@ -1,14 +1,14 @@
-# Conduit
+# VPN Client
 
 Fast, light OpenVPN client. Import any .ovpn profile and pick which apps use the VPN.
 
-**[Website](https://conduit.itsash.in)** · **[Download APK](https://github.com/its-ash/conduit/releases/latest/download/conduit.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://vpn-client.itsash.in)** · **[Download APK](https://github.com/its-ash/vpn-client/releases/latest/download/vpn-client.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
 - **Any OpenVPN server**: the official OpenVPN 3 core (the engine of OpenVPN Connect) with OpenSSL 3.5,
   compiled to native arm64 code. AES-GCM and ChaCha20-Poly1305 use the CPU's crypto instructions.
-- **Import profiles**: Conduit shows in Android's "Open with" and "Share" lists for `.ovpn`, `.conf`
+- **Import profiles**: VPN Client shows in Android's "Open with" and "Share" lists for `.ovpn`, `.conf`
   and `.zip` VPN files (Files, mail, chat, browsers). A provider's `.zip` imports every profile in it,
   with its `ca.crt`, `ta.key`, `client.p12` and other files copied inside. Several files at once work too.
   Inline certificates, `tls-auth`, `tls-crypt`, `tls-crypt-v2`, UDP and TCP, IPv4 and IPv6.
@@ -28,11 +28,11 @@ Fast, light OpenVPN client. Import any .ovpn profile and pick which apps use the
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Conduit from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/conduit/releases/latest/download/conduit.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update VPN Client from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/vpn-client/releases/latest/download/vpn-client.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) or later on a 64-bit ARM phone. Android runs one VPN at a time, so
-Conduit and NetShield cannot be on together.
+VPN Client and NetShield cannot be on together.
 
 ## Develop
 
@@ -50,7 +50,7 @@ make deploy   # bump version, build, tag, push, GitHub release (see store.mk)
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `conduit.apk`. Ash Store and the website pick up the new
+a GitHub release with `vpn-client.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout
@@ -61,7 +61,7 @@ android/app/src/main/
 ├── cpp/
 │   ├── CMakeLists.txt         # libtunnl.so: -O2, LTO, gc-sections, only JNI symbols exported
 │   └── tunnl_jni.cpp          # OpenVPNClient subclass: tun builder, protect, events, logs
-└── kotlin/com/itsash/Conduit/
+└── kotlin/com/itsash/VPN Client/
     ├── Engine.kt              # JNI wrapper of one session
     ├── TunnlVpnService.kt     # VpnService: Builder, per-app routing, network changes, notification
     ├── Store.kt               # profiles, settings, key store encrypted secrets
@@ -78,9 +78,9 @@ lib/
 
 ## License
 
-No license file is included for Conduit's own code yet. Bundled libraries: OpenVPN 3 core
+No license file is included for VPN Client's own code yet. Bundled libraries: OpenVPN 3 core
 (MPL-2.0 or AGPL-3.0, used unmodified under MPL-2.0; source at github.com/OpenVPN/openvpn3),
 OpenSSL (Apache-2.0), asio (BSL-1.0, with OpenVPN's patches), fmt (MIT), lz4 (BSD-2-Clause).
-"OpenVPN" is a trademark of OpenVPN Inc.; Conduit is not affiliated with it.
+"OpenVPN" is a trademark of OpenVPN Inc.; VPN Client is not affiliated with it.
 
 Built by [itsash.in](https://itsash.in).

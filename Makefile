@@ -1,4 +1,4 @@
-STORE_ID := conduit
+STORE_ID := vpn-client
 
 .PHONY: run build test deps clean distclean
 
@@ -24,10 +24,10 @@ distclean: clean
 	rm -rf native/third_party
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/tunnl.apk
+EXTRA_ASSETS := dist/tunnl.apk dist/conduit.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/tunnl.apk
+	@mkdir -p dist && cp "$(APK)" dist/tunnl.apk && cp "$(APK)" dist/conduit.apk
 
 include store.mk
